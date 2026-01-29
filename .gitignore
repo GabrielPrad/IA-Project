@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build
+dist/
+build/
+
+# Env
+.env
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
